@@ -1,0 +1,16 @@
+{% extends 'maintemplate.html' %}
+
+{%block title %}کارگاه ها 
+{%endblock%}
+{%block content%}
+{% for workshop in workshops %}
+    <div class="workshop">
+        <h3>{{ workshop.title }}</h3>
+        <p>{{ workshop.description }}</p>
+        <p>تاریخ: {{ workshop.date }}</p>
+        <p>مدرس: {{ workshop.teacher }}</p>
+    </div>
+{% empty %}
+    <p>هیچ ورک‌شاپی ثبت نشده است.</p>
+{% endfor %}
+{%endblock%}

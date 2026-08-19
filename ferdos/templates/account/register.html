@@ -1,0 +1,33 @@
+{% extends 'maintemplate.html' %}
+
+{%block title%}
+ثبت نام  
+{%endblock%}
+
+
+{% block content %}
+{% if errors %}
+        <div style="color: red; border: 1px solid red; padding: 10px; margin-bottom: 20px;">
+            <strong>خطا:</strong>
+            <ul>
+                {% for error in errors %}
+                    <li>{{ error }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endif %}
+
+<form method="post">
+    {% csrf_token %}
+
+    <label> نام کاربری</label>
+    <input type="text" name="username" required>
+
+    <label>رمز عبور</label>
+    <input type="text" name="password" required>>
+
+    
+
+    <button type="submit">ثبت نام </button>
+</form>
+{%endblock%}

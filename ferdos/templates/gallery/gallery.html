@@ -1,0 +1,15 @@
+{% extends "maintemplate.html" %}
+{%block title%}
+تصاویر
+{%endblock%}
+{%block content%}
+<h1>صفحه تصاویر</h1>
+{% comment %} <img src="{{media_url}}images/images4.jpg" alt="یک تصویر"> {% endcomment %}
+
+{% for image in imagelist %}
+<img src="{{media_url}}images/{{image}}" alt="یک تصویر" class='img-class'>
+
+
+{% endfor %} 
+
+{%endblock%}

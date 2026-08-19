@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="وب‌سایت باغ فردوس - موزه سینمای ایران">
+    <meta name="keywords" content="باغ فردوس, موزه سینما, تهران, گردشگری">
+    <meta name="author" content="Bagh Ferdows">
+    
+    <!-- Bootstrap 5 RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 (آیکون‌ها) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Font (وزیرمتن - فونت فارسی) -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- استایل سفارشی -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+    <title>
+        {% block title %}
+            باغ فردوس - موزه سینمای ایران
+        {% endblock %}
+    </title>
+    
+   
+</head>
+<body>
+    <!-- هدر -->
+    {% include "partials/header.html" %}
+    
+    <!-- نوار ناوبری -->
+    {% include "partials/navbar.html" %}
+    
+   
+    
+    <!-- محتوای اصلی -->
+    <main class="main-content">
+        {% block content %}
+        {% endblock %}
+    </main>
+    
+    <!-- فوتر -->
+    {% include "partials/footer.html" %}
+    
+    <!-- اسکریپت‌ها -->
+    {% include "partials/script.html" %}
+    
+ 
+</body>
+</html>

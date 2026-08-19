@@ -1,0 +1,22 @@
+{% extends 'maintemplate.html' %}
+
+{%block title %}
+خاطرات
+{%endblock%}
+{%block content%}
+<h3>صفحه خاطرات  </h3>
+<form method="post">
+    {% csrf_token %}
+
+    <label>عنوان خاطره</label>
+    <input type="text" name="title" required>
+
+    <label>متن خاطره</label>
+    <textarea name="content" required></textarea>
+
+    <label>تصویر (آدرس URL)</label>
+    <input type="text" name="image">
+
+    <button type="submit">ثبت خاطره</button>
+</form>
+{%endblock%}
